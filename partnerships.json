@@ -1,0 +1,20 @@
+{
+  "guilds": {
+    "1515882772399652894": {
+      "publication_channel_id": 1582503016064352287,
+      "staff_role_id": 1518010316741410876,
+      "ticket_category_id": 1555713519175868476,
+      "promotion_text": "#  NINJAZIN TV\n\n🚀 **Uma comunidade feita para quem gosta de participar e interagir!**\n\n>👑 **Administração ativa e organização**\n>🎁 **Sorteios frequentes**\n>🎮 **Dinâmicas e eventos**\n>💬 **Interação constante com os membros**\n>✨ **Novidades e muito mais!**\n\n🔥 Quer fazer parte dessa comunidade? **Entre agora e venha participar com a gente!**\nhttps://discord.gg/SqcYVcSwen\n\n@everyone",
+      "ping_type": "role",
+      "ping_role_id": 1582847904618512415
+    }
+  },
+  "tickets": {
+    "1583678154260877366": {
+      "guild_id": 1515882772399652894,
+      "user_id": 1414293502686396557,
+      "phase": "submitting_ad",
+      "partner_text": ""
+    }
+  }
+}

@@ -1,0 +1,654 @@
+{
+  "1548131510337409106": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1529279157534720082,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [],
+    "started": true,
+    "closed": false
+  },
+  "1548132410980438148": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1529279157534720082,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [],
+    "started": true,
+    "closed": false
+  },
+  "1548352135442202705": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1529279157534720082,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [],
+    "started": false,
+    "closed": false
+  },
+  "1548508397807345747": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1547349381789786222,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1423878342926667817
+    ],
+    "started": true,
+    "closed": false
+  },
+  "1548508952906694667": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1543630735968178227,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1499844691565482024
+    ],
+    "started": true,
+    "closed": true
+  },
+  "1548511101790982215": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1529279157534720082,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 3,
+    "winner_ids": [],
+    "started": false,
+    "closed": false
+  },
+  "1548511366070009887": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1543630735968178227,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 2,
+    "winner_ids": [
+      1484980427130405045,
+      1473734219179098197
+    ],
+    "started": true,
+    "closed": true
+  },
+  "1548515482141982804": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1518306624899518665,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1423878342926667817
+    ],
+    "started": true,
+    "closed": true
+  },
+  "1548516654441570395": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1529279157534720082,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1423878342926667817
+    ],
+    "started": true,
+    "closed": true
+  },
+  "1548519043428786329": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1529279157534720082,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1423878342926667817
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532531268972052540,
+    "announcement_title": "Resultado do Admin-Abuzze",
+    "announcement_description": "Parabéns {winners}! Você ganhou o cargo {role}!",
+    "announcement_color": "FF0000",
+    "announcement_image_url": "https://i.imgur.com/v6uo8eJ.gif",
+    "image_url": "https://i.imgur.com/v6uo8eJ.gif"
+  },
+  "1549227331925708922": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1518306624899518665,
+    "creator_id": 1355719385305845800,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [],
+    "started": false,
+    "closed": false,
+    "role_id": null,
+    "announcement_title": "Resultado do Admin-Abuse",
+    "announcement_description": "Parabéns {winners}! Você ganhou o cargo {role}!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1550309708902965359": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1548693988272373810,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎲",
+    "winner_limit": 1,
+    "winner_ids": [
+      1423878342926667817
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1518053781684883589,
+    "announcement_title": "Resultado do Admin-Abuzze",
+    "announcement_description": "# 🏆 ADMIN ABUZZE — RESULTADO!\n\n🎉 **Temos nossos vencedores!**\n\nParabéns aos **5 membros mais rápidos** que conseguiram reagir após a reação da STAFF e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:**\n\n> 🏆 {winners}\n> 🏆 {winners}\n> 🏆 {winners}\n> 🏆 {winners}\n> 🏆 {winners}\n\n🎁 **Prêmio:<@&1518053781684883589>** \n\n👏 Parabéns a todos os vencedores! E obrigado a todos que participaram.\n\n🔥 **Fiquem atentos, porque em breve teremos mais eventos!**",
+    "announcement_color": "FF0000",
+    "announcement_image_url": "",
+    "image_url": "https://i.imgur.com/FGDdG9m.png"
+  },
+  "1550314889283641455": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1515889105030877255,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1478905303599812693
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1518053781684883589,
+    "announcement_title": "Resultado do Admin-Abuzze",
+    "announcement_description": "Claro! Fiz em um estilo profissional e com destaque para o vencedor:\n\n# 🏆 ADMIN ABUZZE — RESULTADO!\n\n🎉 **Temos nossos vencedores!**\n\nParabéns aos **5 membros mais rápidos** que conseguiram reagir após a reação da STAFF e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:**\n\n> 🏆  {winners}\n> 🏆  {winners}\n> 🏆  {winners}\n> 🏆  {winners}\n> 🏆  {winners}\n\n🎁 **Prêmio:** <@&CARGO>\n\n👏 Parabéns a todos os vencedores! E obrigado a todos que participaram.\n\n🔥 **Fiquem atentos, porque em breve teremos mais eventos!**\n\nParabéns {winners}! Você ganhou o cargo {role}!",
+    "announcement_color": "FF0000",
+    "announcement_image_url": "",
+    "image_url": "https://i.imgur.com/FGDdG9m.png"
+  },
+  "1550629505993941023": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎲",
+    "winner_limit": 2,
+    "winner_ids": [
+      1460079977872752691,
+      1545202851553218564
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1518053781684883589,
+    "announcement_title": "Resultado do Admin-Abuzze",
+    "announcement_description": "Claro! Fiz em um estilo profissional e com destaque para o vencedor:\n\n# 🏆 ADMIN ABUZZE — RESULTADO!\n\n🎉 **Temos nossos vencedores!**\n\nParabéns aos **5 membros mais rápidos** que conseguiram reagir após a reação da STAFF e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:**\n\n> 🏆  {winners}\n> 🏆  {winners}\n\n🎁 **Prêmio:** <@&CARGO>\n\n👏 Parabéns a todos os vencedores! E obrigado a todos que participaram.\n\n🔥 **Fiquem atentos, porque em breve teremos mais eventos!**\n\nParabéns {winners}! Você ganhou o cargo {role}!",
+    "announcement_color": "FF0000",
+    "announcement_image_url": "",
+    "image_url": "https://i.imgur.com/FGDdG9m.png"
+  },
+  "1550631874534314066": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1093272615512191127
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1518053781684883589,
+    "announcement_title": "Resultado do Admin-Abuzze",
+    "announcement_description": "Claro! Fiz em um estilo profissional e com destaque para o vencedor:\n\n# 🏆 ADMIN ABUZZE — RESULTADO!\n\n🎉 **Temos nossos vencedores!**\n\nParabéns aos **5 membros mais rápidos** que conseguiram reagir após a reação da STAFF e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:**\n\n> 🏆  {winners}\n\n🎁 **Prêmio:** <@&CARGO>\n\n👏 Parabéns a todos os vencedores! E obrigado a todos que participaram.\n\n🔥 **Fiquem atentos, porque em breve teremos mais eventos!**\n\nParabéns {winners}! Você ganhou o cargo {role}!",
+    "announcement_color": "FF0000",
+    "announcement_image_url": "",
+    "image_url": "https://i.imgur.com/FGDdG9m.png"
+  },
+  "1550633303915106335": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1423878342926667817
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532535640514887763,
+    "announcement_title": "Resultado do Admin-Abuzze",
+    "announcement_description": "# 🏆 ADMIN ABUZZE — RESULTADO!\n\n🎉 **Temos nossos vencedores!**\n\nParabéns aos **5 membros mais rápidos** que conseguiram reagir após a reação da STAFF e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:**\n\n> 🏆  {winners}\n\n🎁 **Prêmio:**<@&1532535640514887763>\n\n👏 Parabéns a todos os vencedores! E obrigado a todos que participaram.\n\n🔥 **Fiquem atentos, porque em breve teremos mais eventos!**\n\nParabéns {winners}! Você ganhou o cargo {role}!",
+    "announcement_color": "FF0000",
+    "announcement_image_url": "",
+    "image_url": "https://i.imgur.com/FGDdG9m.png"
+  },
+  "1550635481094684824": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🔥",
+    "winner_limit": 2,
+    "winner_ids": [
+      1478905303599812693
+    ],
+    "started": true,
+    "closed": false,
+    "role_id": 1532535878398771260,
+    "announcement_title": "Resultado do Admin-Abuzze",
+    "announcement_description": "Claro! Fiz em um estilo profissional e com destaque para o vencedor:\n\n# 🏆 ADMIN ABUZZE — RESULTADO!\n\n🎉 **Temos nossos vencedores!**\n\nParabéns aos **5 membros mais rápidos** que conseguiram reagir após a reação da STAFF e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:**\n\n> 🏆  {winners}\n\n🎁 **Prêmio:**<@&1532535878398771260>\n\n👏 Parabéns a todos os vencedores! E obrigado a todos que participaram.\n\n🔥 **Fiquem atentos, porque em breve teremos mais eventos!**\n\nParabéns {winners}! Você ganhou o cargo {role}!",
+    "announcement_color": "FF0000",
+    "announcement_image_url": "",
+    "image_url": "https://i.imgur.com/FGDdG9m.png"
+  },
+  "1550638071723327590": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🛒",
+    "winner_limit": 1,
+    "winner_ids": [
+      1473734219179098197
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532222072716005669,
+    "announcement_title": "Resultado do Admin-Abuzze",
+    "announcement_description": "# 🏆 ADMIN ABUZZE — RESULTADO!\n\n🎉 **Temos nossos vencedores!**\n\nParabéns ao **membros mais rápido** que conseguiu reagir após a reação da STAFF e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:**\n\n> 🏆  {winners}\n\n🎁 **Prêmio:** <@&1532222072716005669>\n\n👏 Parabéns a todos os vencedores! E obrigado a todos que participaram.\n\n🔥 **Fiquem atentos, porque em breve teremos mais eventos!**\n\nParabéns {winners}! Você ganhou o cargo {role}!",
+    "announcement_color": "FF0000",
+    "announcement_image_url": "",
+    "image_url": "https://i.imgur.com/FGDdG9m.png"
+  },
+  "1551076732675686400": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1548693988272373810,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 2,
+    "winner_ids": [],
+    "started": false,
+    "closed": false,
+    "role_id": 1532467893529477231,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedores!**\n\nParabéns aos **2 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551703345788489749": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1547349381789786222,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [],
+    "started": true,
+    "closed": false,
+    "role_id": 1517923355179749416,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551707823048630285": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1547349381789786222,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [],
+    "started": true,
+    "closed": false,
+    "role_id": 1518053781684883589,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551731580253507636": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1442697114277904457
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532530682885050478,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551732774292033557": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "👀",
+    "winner_limit": 1,
+    "winner_ids": [
+      1442697114277904457
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532531081319026698,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551733872214151210": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532467893529477231,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551735457904070739": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1442697114277904457
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532531268972052540,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551736724520960142": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532530847888969788,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551737523309650042": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532222072716005669,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1551738501622665226": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532535640514887763,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1552129390349910048": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 708001202226593893,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1519457570987708537
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532530682885050478,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553621171793170513": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1547349381789786222,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [],
+    "started": false,
+    "closed": false,
+    "role_id": 1532530682885050478,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553621239111749756": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      1423878342926667817
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532530682885050478,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553905657344827516": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532467893529477231,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553906614833250345": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532531081319026698,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553907825044885546": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 708001202226593893,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532530847888969788,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553909352568590368": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 708001202226593893,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532535878398771260,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553911955687874611": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 708001202226593893,
+    "winning_emoji": "🎁",
+    "winner_limit": 3,
+    "winner_ids": [
+      545315550918869011,
+      1442697114277904457,
+      1484980427130405045
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1553911544352612444,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedores!**\n\nParabéns aos **3 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553913330761080945": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 708001202226593893,
+    "winning_emoji": "🎁",
+    "winner_limit": 2,
+    "winner_ids": [
+      1513101775664844824,
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532535640514887763,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedores!**\n\nParabéns aos **2 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1553915132122370075": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1550628993399521280,
+    "creator_id": 708001202226593893,
+    "winning_emoji": "🎁",
+    "winner_limit": 2,
+    "winner_ids": [
+      1513101775664844824,
+      545315550918869011
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1532222072716005669,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedores!**\n\nParabéns aos **2 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1555182192878157898": {
+    "guild_id": 1488510909901967371,
+    "channel_id": 1553837343885238455,
+    "creator_id": 1414293502686396557,
+    "winning_emoji": "🔥",
+    "winner_limit": 1,
+    "winner_ids": [
+      708001319377567863
+    ],
+    "started": true,
+    "closed": true,
+    "role_id": 1553835999157690448,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  },
+  "1555182537834496092": {
+    "guild_id": 1515882772399652894,
+    "channel_id": 1518812564526465134,
+    "creator_id": 1423878342926667817,
+    "winning_emoji": "🎁",
+    "winner_limit": 1,
+    "winner_ids": [],
+    "started": false,
+    "closed": false,
+    "role_id": 1554864681296855042,
+    "announcement_title": "🏆 Resultado do Admin-Abuzze",
+    "announcement_description": "🎉 **Temos nossos vencedor!**\n\nParabéns aos **1 membros mais rápidos** que reagiram e garantiram o prêmio! 🔥\n\n🥇 **Vencedor:** {winners}\n\n🎁 **Prêmio:** {role}\n\n👏 Obrigado a todos que participaram!",
+    "announcement_color": "5865F2",
+    "announcement_image_url": "",
+    "image_url": ""
+  }
+}

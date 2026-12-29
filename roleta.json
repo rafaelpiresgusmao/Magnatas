@@ -1,0 +1,85 @@
+{
+  "configs": {
+    "1515882772399652894": {
+      "channel_id": 1555667670190264390,
+      "message_id": 1556852740410318891,
+      "role_prizes": {
+        "1554864681296855042": 10.0,
+        "1532467893529477231": 10.0,
+        "1551773020366831637": 20.0,
+        "1532531268972052540": 10.0
+      },
+      "coins_amount": 100,
+      "coins_chance": 50.0,
+      "shop": {
+        "1554864681296855042": 1000,
+        "1532467893529477231": 100,
+        "1553911544352612444": 200,
+        "1532531081319026698": 400,
+        "1532530847888969788": 300,
+        "1532531268972052540": 1000,
+        "1532530682885050478": 200,
+        "1551773020366831637": 50,
+        "1518053781684883589": 3000,
+        "1532535878398771260": 300,
+        "1532535640514887763": 250
+      },
+      "embed_title": "** 🎰 ROLETA DIÁRIA **",
+      "embed_description": "Gire a roleta **diariamente** e tente a sorte para conquistar um **cargo exclusivo**!\n\n🍀 Caso não consiga um cargo, você receberá **Coins**, que podem ser **acumuladas** e posteriormente **trocadas por cargos**.\n\n🎯 **Gire todos os dias e aumente suas chances de conquistar cargos!**",
+      "embed_color": 16711680,
+      "gif_url": "https://i.imgur.com/MzdwRz1.png"
+    },
+    "1488510909901967371": {
+      "channel_id": null,
+      "message_id": null,
+      "role_prizes": {},
+      "shop": {},
+      "embed_title": "🎡 Roleta diária",
+      "embed_description": "Membros podem girar uma vez por dia. Administradores podem girar quantas vezes quiserem para testar.",
+      "embed_color": 15105570,
+      "gif_url": ""
+    }
+  },
+  "members": {
+    "1515882772399652894": {
+      "1414293502686396557": {
+        "coins": 0,
+        "last_spin": "2026-10-02"
+      },
+      "1423878342926667817": {
+        "coins": 200,
+        "last_spin": null
+      },
+      "708001202226593893": {
+        "coins": 275,
+        "last_spin": null
+      },
+      "1355719385305845800": {
+        "coins": 225,
+        "last_spin": "2026-10-03"
+      }
+    }
+  },
+  "middleman_payment_ledger": {
+    "1515882772399652894:1555789722616336414:buyer": {
+      "amount": 100,
+      "middleman_id": 1355719385305845800
+    },
+    "1515882772399652894:1555795468733390888:seller": {
+      "amount": 25,
+      "middleman_id": 1355719385305845800
+    },
+    "1515882772399652894:1555812875304435722:buyer": {
+      "amount": 75,
+      "middleman_id": 1423878342926667817
+    },
+    "1515882772399652894:1555815243907735663:buyer": {
+      "amount": 75,
+      "middleman_id": 1423878342926667817
+    },
+    "1515882772399652894:1556763849607221291:buyer": {
+      "amount": 225,
+      "middleman_id": 1423878342926667817
+    }
+  }
+}

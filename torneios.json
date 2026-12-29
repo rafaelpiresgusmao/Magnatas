@@ -1,0 +1,83 @@
+{
+  "events": {
+    "1561195718675529999": {
+      "guild_id": 1515882772399652894,
+      "channel_id": 1529279157534720082,
+      "message_id": 1561195718675529999,
+      "role_id": 1561166200409563307,
+      "participant_limit": 2,
+      "participants": [
+        1414293502686396557
+      ],
+      "status": "open",
+      "title": "GARAMA",
+      "description": "GARAMA TESTE",
+      "color": 5793266,
+      "image_url": null,
+      "bracket_message_ids": []
+    },
+    "1561198126973329502": {
+      "guild_id": 1515882772399652894,
+      "channel_id": 1529279157534720082,
+      "message_id": 1561198126973329502,
+      "role_id": 1554864681296855042,
+      "participant_limit": 2,
+      "participants": [
+        1414293502686396557
+      ],
+      "status": "open",
+      "title": "GARAMA",
+      "description": "terste",
+      "color": 5793266,
+      "image_url": null,
+      "bracket_message_ids": []
+    },
+    "1561199209351483493": {
+      "guild_id": 1515882772399652894,
+      "channel_id": 1529279157534720082,
+      "message_id": 1561199209351483493,
+      "role_id": 1554864681296855042,
+      "participant_limit": 2,
+      "participants": [
+        1414293502686396557,
+        1423878342926667817
+      ],
+      "status": "closed",
+      "title": "GARAMA",
+      "description": "GARAMA TESTE",
+      "color": 5793266,
+      "image_url": null,
+      "bracket_message_ids": [
+        1561207170257780749
+      ]
+    },
+    "1561206964103422113": {
+      "guild_id": 1515882772399652894,
+      "channel_id": 1529279157534720082,
+      "message_id": 1561206964103422113,
+      "role_id": 1554864681296855042,
+      "participant_limit": 2,
+      "participants": [],
+      "status": "open",
+      "title": "ASDASD",
+      "description": "HHSADH",
+      "color": 5793266,
+      "image_url": null,
+      "bracket_message_ids": []
+    },
+    "1561207990055608391": {
+      "guild_id": 1515882772399652894,
+      "channel_id": 1529279157534720082,
+      "message_id": 1561207990055608391,
+      "role_id": 1554864681296855042,
+      "participant_limit": 2,
+      "participants": [],
+      "status": "open",
+      "title": "asefas",
+      "description": "asd",
+      "color": 5793266,
+      "image_url": null,
+      "bracket_message_ids": []
+    }
+  }
+}

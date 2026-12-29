@@ -1,0 +1,742 @@
+{
+  "guilds": {
+    "1515882772399652894": {
+      "panel_channel_id": 1556763658057556038,
+      "category_id": 1556758433821364336,
+      "embed_title": "Middleman Cargos",
+      "embed_description": "> 🛡️ **MIDDLEMAN — NINJAZIN TV**\n>\n> Realizamos **Middleman exclusivamente para negociações de cargos**.\n>\n> 💰 Pagamento **somente por Coins**.\n> 🚫 **Não envolve dinheiro real, Pix ou qualquer outro pagamento em dinheiro.**\n>\n> 🔒 Mais segurança na entrega do **cargo e das Coins**.\n>\n> 📩 Para solicitar, abra um ticket.",
+      "embed_color": 16711680,
+      "fee_coins": 25,
+      "intermediaries": [
+        1355719385305845800,
+        1414293502686396557,
+        1423878342926667817
+      ],
+      "tickets": {
+        "1555789722616336414": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "role_id": 1532467893529477231,
+          "amount": 50,
+          "fee_coins": 50,
+          "fee_payer": "buyer",
+          "confirmations": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "middleman_id": 1355719385305845800,
+          "payments": {
+            "buyer_paid": true,
+            "seller_paid": true
+          },
+          "status": "complete",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "Termos definidos: cargo <@&1532467893529477231>, 50 coins; pagador da taxa: Comprador.",
+            "<@1414293502686396557> confirmou os termos.",
+            "<@708001202226593893> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1355719385305845800> assumiu o ticket.",
+            "<@1414293502686396557> pagou 100 coins ao intermediador.",
+            "Todos os pagamentos foram registrados pelo bot.",
+            "<@1355719385305845800> transferiu <@&1532467893529477231> de <@708001202226593893> para <@1414293502686396557>."
+          ],
+          "message_id": 1555789726064185374
+        },
+        "1555790871427948605": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557
+          ],
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "negotiating",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>."
+          ],
+          "message_id": 1555790874422546453
+        },
+        "1555793660971454514": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557
+          ],
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "negotiating",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>."
+          ],
+          "message_id": 1555793663395897365
+        },
+        "1555793779619921940": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "role_id": 1532467893529477231,
+          "amount": 100,
+          "fee_coins": 50,
+          "fee_payer": "buyer",
+          "confirmations": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "middleman_id": 1355719385305845800,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": true
+          },
+          "status": "claimed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "Cargo negociado selecionado: <@&1532467893529477231>.",
+            "A taxa será paga por comprador.",
+            "Valor negociado informado: 100 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@1414293502686396557> confirmou os termos.",
+            "<@708001202226593893> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1355719385305845800> assumiu o ticket."
+          ],
+          "message_id": 1555793782493151344
+        },
+        "1555795468733390888": {
+          "creator_id": 708001202226593893,
+          "participants": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "role_id": 1532467893529477231,
+          "amount": 100,
+          "fee_coins": 50,
+          "fee_payer": "split",
+          "confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "middleman_id": 1355719385305845800,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": true
+          },
+          "status": "claimed",
+          "history": [
+            "Ticket aberto por <@708001202226593893>.",
+            "<@1414293502686396557> foi adicionado ao ticket.",
+            "Cargo negociado selecionado: <@&1532467893529477231>.",
+            "A taxa será paga por ambos.",
+            "Valor negociado informado: 100 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@708001202226593893> confirmou os termos.",
+            "<@1414293502686396557> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1355719385305845800> assumiu o ticket.",
+            "<@1414293502686396557> pagou 25 coins ao intermediador."
+          ],
+          "message_id": 1555795471472009308
+        },
+        "1555798464120627230": {
+          "creator_id": 708001202226593893,
+          "participants": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "negotiating",
+          "history": [
+            "Ticket aberto por <@708001202226593893>.",
+            "<@1414293502686396557> foi adicionado ao ticket."
+          ],
+          "message_id": 1555798468847603783
+        },
+        "1555801323440709644": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "1414293502686396557": "seller",
+            "708001202226593893": "buyer"
+          },
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "product_confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "negotiating",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@1414293502686396557> se identificou como vendedor.",
+            "<@708001202226593893> se identificou como comprador."
+          ],
+          "message_id": 1555801328113164409
+        },
+        "1555803332126183484": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "1414293502686396557": "seller",
+            "708001202226593893": "buyer"
+          },
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "product_confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "negotiating",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@1414293502686396557> se identificou como vendedor.",
+            "<@708001202226593893> se identificou como comprador."
+          ],
+          "message_id": 1555803336626802813
+        },
+        "1555805735500386336": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "1414293502686396557": "seller",
+            "708001202226593893": "buyer"
+          },
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "product_confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "negotiating",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@1414293502686396557> se identificou como vendedor.",
+            "<@708001202226593893> se identificou como comprador."
+          ],
+          "message_id": 1555805739644231710
+        },
+        "1555806028636102656": {
+          "creator_id": 708001202226593893,
+          "participants": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "participant_roles": {
+            "1414293502686396557": "seller",
+            "708001202226593893": "buyer"
+          },
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "product_confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "negotiating",
+          "history": [
+            "Ticket aberto por <@708001202226593893>.",
+            "<@1414293502686396557> foi adicionado ao ticket.",
+            "<@1414293502686396557> se identificou como vendedor.",
+            "<@708001202226593893> se identificou como comprador."
+          ],
+          "message_id": 1555806032796848190
+        },
+        "1555810890270638110": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "708001202226593893": "buyer",
+            "1414293502686396557": "seller"
+          },
+          "role_id": 1551773020366831637,
+          "amount": 50,
+          "fee_coins": 50,
+          "fee_payer": "buyer",
+          "confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "product_confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "middleman_id": 1423878342926667817,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": true
+          },
+          "status": "claimed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@708001202226593893> se identificou como comprador.",
+            "<@1414293502686396557> se identificou como vendedor.",
+            "Cargo selecionado: <@&1551773020366831637>.",
+            "<@708001202226593893> confirmou o cargo negociado.",
+            "<@1414293502686396557> confirmou o cargo negociado.",
+            "A taxa será paga por comprador.",
+            "Valor negociado informado: 50 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@708001202226593893> confirmou os termos.",
+            "<@1414293502686396557> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1423878342926667817> assumiu o ticket."
+          ],
+          "message_id": 1555810894720794635
+        },
+        "1555811782747103262": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "708001202226593893": "seller",
+            "1414293502686396557": "buyer"
+          },
+          "role_id": 1551773020366831637,
+          "amount": 50,
+          "fee_coins": 50,
+          "fee_payer": "buyer",
+          "confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "product_confirmations": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "middleman_id": 1423878342926667817,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": true
+          },
+          "status": "claimed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@708001202226593893> se identificou como vendedor.",
+            "<@1414293502686396557> se identificou como comprador.",
+            "Cargo selecionado: <@&1551773020366831637>.",
+            "<@1414293502686396557> confirmou o cargo negociado.",
+            "<@708001202226593893> confirmou o cargo negociado.",
+            "A taxa será paga por comprador.",
+            "Valor negociado informado: 50 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@708001202226593893> confirmou os termos.",
+            "<@1414293502686396557> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1423878342926667817> assumiu o ticket."
+          ],
+          "message_id": 1555811788065349693
+        },
+        "1555812875304435722": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "708001202226593893": "seller",
+            "1414293502686396557": "buyer"
+          },
+          "role_id": 1551773020366831637,
+          "amount": 25,
+          "fee_coins": 50,
+          "fee_payer": "buyer",
+          "confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "product_confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "middleman_id": 1423878342926667817,
+          "payments": {
+            "buyer_paid": true,
+            "seller_paid": true
+          },
+          "status": "closed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@708001202226593893> se identificou como vendedor.",
+            "<@1414293502686396557> se identificou como comprador.",
+            "Cargo selecionado: <@&1551773020366831637>.",
+            "<@708001202226593893> confirmou o cargo negociado.",
+            "<@1414293502686396557> confirmou o cargo negociado.",
+            "A taxa será paga por comprador.",
+            "Valor negociado informado: 25 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@708001202226593893> confirmou os termos.",
+            "<@1414293502686396557> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1423878342926667817> assumiu o ticket.",
+            "<@1414293502686396557> pagou 75 coins ao intermediador.",
+            "Todos os pagamentos foram registrados pelo bot.",
+            "<@1423878342926667817> transferiu <@&1551773020366831637> de <@708001202226593893> para <@1414293502686396557>.",
+            "<@1423878342926667817> fechou o ticket."
+          ],
+          "message_id": 1555812883445710999
+        },
+        "1555813951260860446": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "1414293502686396557": "buyer",
+            "708001202226593893": "seller"
+          },
+          "role_id": 1551773020366831637,
+          "amount": 25,
+          "fee_coins": 50,
+          "fee_payer": "buyer",
+          "confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "product_confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "middleman_id": 1423878342926667817,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": true
+          },
+          "status": "claimed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@1414293502686396557> se identificou como comprador.",
+            "<@1414293502686396557> se identificou como vendedor.",
+            "<@1414293502686396557> se identificou como comprador.",
+            "<@708001202226593893> se identificou como vendedor.",
+            "Cargo selecionado: <@&1551773020366831637>.",
+            "<@708001202226593893> confirmou o cargo negociado.",
+            "<@1414293502686396557> confirmou o cargo negociado.",
+            "A taxa será paga por comprador.",
+            "Valor negociado informado: 25 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@708001202226593893> confirmou os termos.",
+            "<@1414293502686396557> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1423878342926667817> assumiu o ticket."
+          ],
+          "message_id": 1555813967727820821
+        },
+        "1555815245988241499": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557
+          ],
+          "participant_roles": {},
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "product_confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "closed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@1414293502686396557> cancelou a negociação."
+          ],
+          "message_id": 1555815250895568927
+        },
+        "1555815243907735663": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "1414293502686396557": "buyer",
+            "708001202226593893": "seller"
+          },
+          "role_id": 1551773020366831637,
+          "amount": 25,
+          "fee_coins": 50,
+          "fee_payer": "buyer",
+          "confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "product_confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "middleman_id": 1423878342926667817,
+          "payments": {
+            "buyer_paid": true,
+            "seller_paid": true
+          },
+          "status": "closed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@1414293502686396557> se identificou como comprador.",
+            "<@708001202226593893> se identificou como vendedor.",
+            "Cargo selecionado: <@&1551773020366831637>.",
+            "<@708001202226593893> confirmou o cargo negociado.",
+            "<@1414293502686396557> confirmou o cargo negociado.",
+            "A taxa será paga por comprador.",
+            "Valor negociado informado: 25 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@708001202226593893> confirmou os termos.",
+            "<@1414293502686396557> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1423878342926667817> assumiu o ticket.",
+            "<@1414293502686396557> pagou 75 coins ao intermediador.",
+            "Todos os pagamentos foram registrados pelo bot.",
+            "<@1423878342926667817> transferiu <@&1551773020366831637> de <@708001202226593893> para <@1414293502686396557>.",
+            "<@1423878342926667817> fechou o ticket."
+          ],
+          "message_id": 1555815250547187793
+        },
+        "1555817090361987126": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557
+          ],
+          "participant_roles": {},
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 50,
+          "fee_payer": null,
+          "confirmations": [],
+          "product_confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "closed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@1414293502686396557> cancelou a negociação."
+          ],
+          "message_id": 1555817095592153149
+        },
+        "1556763849607221291": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "1414293502686396557": "buyer",
+            "708001202226593893": "seller"
+          },
+          "role_id": 1532530682885050478,
+          "amount": 200,
+          "fee_coins": 25,
+          "fee_payer": "buyer",
+          "confirmations": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "product_confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "middleman_id": 1423878342926667817,
+          "payments": {
+            "buyer_paid": true,
+            "seller_paid": true
+          },
+          "status": "closed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@1414293502686396557> se identificou como comprador.",
+            "<@708001202226593893> se identificou como vendedor.",
+            "Cargo selecionado: <@&1532530682885050478>.",
+            "<@708001202226593893> confirmou o cargo negociado.",
+            "<@1414293502686396557> confirmou o cargo negociado.",
+            "A taxa será paga por comprador.",
+            "Valor negociado informado: 200 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@1414293502686396557> confirmou os termos.",
+            "<@708001202226593893> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1423878342926667817> assumiu o ticket.",
+            "<@1414293502686396557> pagou 225 coins ao intermediador.",
+            "Todos os pagamentos foram registrados pelo bot.",
+            "<@1423878342926667817> transferiu <@&1532530682885050478> de <@708001202226593893> para <@1414293502686396557>.",
+            "<@1423878342926667817> fechou o ticket."
+          ],
+          "message_id": 1556763855428784209
+        },
+        "1556845351233789962": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557,
+            708001202226593893
+          ],
+          "participant_roles": {
+            "1414293502686396557": "buyer",
+            "708001202226593893": "seller"
+          },
+          "role_id": 1532531081319026698,
+          "amount": 50,
+          "fee_coins": 25,
+          "fee_payer": "buyer",
+          "confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "product_confirmations": [
+            708001202226593893,
+            1414293502686396557
+          ],
+          "middleman_id": 1423878342926667817,
+          "payments": {
+            "buyer_paid": true,
+            "seller_paid": true
+          },
+          "status": "closed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@708001202226593893> foi adicionado ao ticket.",
+            "<@1414293502686396557> se identificou como comprador.",
+            "<@708001202226593893> se identificou como vendedor.",
+            "Cargo selecionado: <@&1532531081319026698>.",
+            "<@708001202226593893> confirmou o cargo negociado.",
+            "<@1414293502686396557> confirmou o cargo negociado.",
+            "A taxa será paga por comprador.",
+            "Valor negociado informado: 50 coins.",
+            "Dados completos; aguardando confirmação dos participantes.",
+            "<@708001202226593893> confirmou os termos.",
+            "<@1414293502686396557> confirmou os termos.",
+            "Os dois participantes confirmaram os termos.",
+            "<@1423878342926667817> assumiu o ticket.",
+            "<@1423878342926667817> confirmou o recebimento dos coins dos participantes.",
+            "<@1423878342926667817> transferiu <@&1532531081319026698> de <@708001202226593893> para <@1414293502686396557>.",
+            "<@1423878342926667817> fechou o ticket."
+          ],
+          "message_id": 1556845357177118827,
+          "channel_id": 1556845351233789962,
+          "seller_id": 708001202226593893,
+          "buyer_id": 1414293502686396557,
+          "completed_role_name": "・Strowberry Elephant",
+          "completed_at": "2026-10-06T01:59:38.057696+00:00",
+          "evaluations": {
+            "1414293502686396557": {
+              "rating": 5,
+              "comment": "Top demais!"
+            },
+            "708001202226593893": {
+              "rating": 5,
+              "comment": "Top demais, recomendo!"
+            }
+          },
+          "vouch_message_id": 1556848607016124507,
+          "evaluation_requests_sent": [
+            708001202226593893,
+            1414293502686396557
+          ]
+        },
+        "1556848339570659398": {
+          "creator_id": 1414293502686396557,
+          "participants": [
+            1414293502686396557
+          ],
+          "participant_roles": {},
+          "role_id": null,
+          "amount": null,
+          "fee_coins": 25,
+          "fee_payer": null,
+          "confirmations": [],
+          "product_confirmations": [],
+          "middleman_id": null,
+          "payments": {
+            "buyer_paid": false,
+            "seller_paid": false
+          },
+          "status": "closed",
+          "history": [
+            "Ticket aberto por <@1414293502686396557>.",
+            "<@1414293502686396557> cancelou a negociação."
+          ],
+          "message_id": 1556848347078332427
+        }
+      },
+      "panel_message_id": 1556848294120919132,
+      "vouch_channel_id": 1556841478108614736,
+      "vouch_color": 16711680,
+      "evaluation_channel_id": 1556843509250531448
+    }
+  }
+}

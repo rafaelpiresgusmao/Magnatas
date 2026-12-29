@@ -1,0 +1,18 @@
+{
+  "1515882772399652894": {
+    "Winner": {
+      "title": "🎉 Admin-Abuzze",
+      "description": "🔥 **O ADMIN ABUZZE COMEÇOU!** 🔥\n\n⚡ **ATENÇÃO, MEMBROS!** A disputa já começou!\n\n🎯 Os **5 primeiros membros** que reagirem **após algum membro da STAFF reagir** irão ganhar o **cargo de prêmio**! 🏆\n\n🍀 **Boa sorte a todos!** Quem será rápido o suficiente para garantir o prêmio? 👀\n\n🎁 **Prêmio:** <@&1518053781684883589>",
+      "emoji": "🎁",
+      "winning_emoji": "🎁",
+      "winner_limit": 1,
+      "color": "5865F2",
+      "image_url": "https://i.imgur.com/FGDdG9m.png",
+      "role_id": 1518053781684883589,
+      "announcement_title": "Resultado do Admin-Abuzze",
+      "announcement_description": "Claro! Fiz em um estilo profissional e com destaque para o vencedor:\n\n# 🏆 ADMIN ABUZZE — RESULTADO!\n\n🎉 **Temos nossos vencedores!**\n\nParabéns aos **5 membros mais rápidos** que conseguiram reagir após a reação da STAFF e garantiram o prêmio! 🔥\n\n🥇 **Vencedores:**\n\n> 🏆  {winners}\n> 🏆  {winners}\n> 🏆  {winners}\n> 🏆  {winners}\n> 🏆  {winners}\n\n🎁 **Prêmio:** <@&CARGO>\n\n👏 Parabéns a todos os vencedores! E obrigado a todos que participaram.\n\n🔥 **Fiquem atentos, porque em breve teremos mais eventos!**\n\nParabéns {winners}! Você ganhou o cargo {role}!",
+      "announcement_color": "FF0000",
+      "announcement_image_url": ""
+    }
+  }
+}

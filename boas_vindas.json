@@ -1,0 +1,21 @@
+{
+  "1515882772399652894": {
+    "enabled": true,
+    "channel_id": 1515889105030877255,
+    "role_id": 1583276195766738954,
+    "title": "Boas-vindas!",
+    "description": "👋 Seja muito bem-vindo(a) {member} !\n\n> 🥷 Esperamos que você aproveite nossa comunidade, participe das atividades e faça novas amizades. Divirta-se! 💙",
+    "color": 16711680,
+    "image_url": "",
+    "buttons": [
+      {
+        "label": "Suporte",
+        "url": "https://discord.com/channels/1515882772399652894/1535651164899516476"
+      },
+      {
+        "label": "Guia",
+        "url": "https://discord.com/channels/1515882772399652894/1516215343859634256"
+      }
+    ]
+  }
+}

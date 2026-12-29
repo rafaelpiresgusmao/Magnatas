@@ -1,0 +1,110 @@
+{
+  "configs": {
+    "1515882772399652894": {
+      "channel_id": 1555189562698113196,
+      "staff_role_id": 1518010043876773889,
+      "approved_channel_id": 1550625009389801492
+    }
+  },
+  "suggestions": {
+    "1555188919383887944": {
+      "author_id": 1414293502686396557,
+      "guild_id": 1515882772399652894,
+      "channel_id": 1550625009389801492,
+      "content": "Opa",
+      "attachments": [],
+      "upvotes": [],
+      "downvotes": [],
+      "status": "pending",
+      "verdict_staff_id": null,
+      "verdict_reason": null,
+      "created_at": "2026-10-01 12:04:43.380628+00:00"
+    },
+    "1555188987403178096": {
+      "author_id": 1414293502686396557,
+      "guild_id": 1515882772399652894,
+      "channel_id": 1550625009389801492,
+      "content": "TENHO UMA SUGESTÃO IMPORTANTE PARA O SERVIDOR",
+      "attachments": [],
+      "upvotes": [],
+      "downvotes": [
+        1414293502686396557
+      ],
+      "status": "rejected",
+      "verdict_staff_id": 1414293502686396557,
+      "verdict_reason": "RECUSADA",
+      "created_at": "2026-10-01 12:04:59.534525+00:00"
+    },
+    "1555189067438755903": {
+      "author_id": 1414293502686396557,
+      "guild_id": 1515882772399652894,
+      "channel_id": 1550625009389801492,
+      "content": "ACHO QUE PODEMOS USAR COMO MECNAIMSO O COPILOT",
+      "attachments": [],
+      "upvotes": [
+        1414293502686396557
+      ],
+      "downvotes": [],
+      "status": "approved",
+      "verdict_staff_id": 1414293502686396557,
+      "verdict_reason": "APROVADA",
+      "created_at": "2026-10-01 12:05:18.682180+00:00"
+    },
+    "1555190238064808008": {
+      "author_id": 1414293502686396557,
+      "guild_id": 1515882772399652894,
+      "channel_id": 1555189562698113196,
+      "content": "Sugestão",
+      "attachments": [],
+      "upvotes": [],
+      "downvotes": [],
+      "status": "pending",
+      "verdict_staff_id": null,
+      "verdict_reason": null,
+      "created_at": "2026-10-01 12:09:57.853360+00:00"
+    },
+    "1555570016881999893": {
+      "author_id": 1414293502686396557,
+      "guild_id": 1515882772399652894,
+      "channel_id": 1555189562698113196,
+      "content": "asdwasd",
+      "attachments": [],
+      "upvotes": [],
+      "downvotes": [],
+      "status": "pending",
+      "verdict_staff_id": null,
+      "verdict_reason": null,
+      "created_at": "2026-10-02 13:19:04.204523+00:00"
+    },
+    "1555570540092071999": {
+      "author_id": 1414293502686396557,
+      "guild_id": 1515882772399652894,
+      "channel_id": 1555189562698113196,
+      "content": "asdsadwasdwas",
+      "attachments": [],
+      "upvotes": [
+        1414293502686396557
+      ],
+      "downvotes": [],
+      "status": "approved",
+      "verdict_staff_id": 1414293502686396557,
+      "verdict_reason": "Aprovado",
+      "created_at": "2026-10-02 13:21:08.569678+00:00"
+    },
+    "1555631841300709450": {
+      "author_id": 1414293502686396557,
+      "guild_id": 1515882772399652894,
+      "channel_id": 1555189562698113196,
+      "content": "asdasdwasd",
+      "attachments": [],
+      "upvotes": [
+        1414293502686396557
+      ],
+      "downvotes": [],
+      "status": "approved",
+      "verdict_staff_id": 1414293502686396557,
+      "verdict_reason": "a",
+      "created_at": "2026-10-02 17:24:43.431631+00:00"
+    }
+  }
+}

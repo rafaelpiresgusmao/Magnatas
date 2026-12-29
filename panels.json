@@ -1,0 +1,48 @@
+{
+  "default": {
+    "name": "Painel principal",
+    "panel": {
+      "title": "Central de atendimento",
+      "description": "Clique no menu abaixo para abrir um ticket privado.",
+      "color": 16711680,
+      "image_url": "https://i.imgur.com/MQa2Oxf.gif"
+    },
+    "ticket": {
+      "title": "Atendimento iniciado",
+      "description": "Explique aqui como podemos ajudar você.",
+      "image_url": ""
+    },
+    "categories": {
+      "Suporte": {
+        "role_id": 1517923254961180812,
+        "description": "Atendimento",
+        "channel_category_id": null,
+        "emoji_id": null
+      },
+      "Dúvidas": {
+        "role_id": 1517923254961180812,
+        "description": "Tire suas dúvidas",
+        "channel_category_id": null,
+        "emoji_id": null
+      },
+      "Denúncias": {
+        "role_id": 1517923254961180812,
+        "description": "Faça uma denúncia",
+        "channel_category_id": null,
+        "emoji_id": null
+      }
+    },
+    "log_channel_id": 1548064906031538296,
+    "log_guild_id": 1488510909901967371,
+    "staff_ticket_counts": {
+      "1414293502686396557": 8,
+      "1355719385305845800": 1,
+      "708001202226593893": 1
+    },
+    "evaluation_channel_id": 1521692034178613398,
+    "evaluation_title": "⭐ Avaliação recebida",
+    "evaluation_description": "Avalie o atendimento recebido.",
+    "evaluation_color": 16711680,
+    "evaluation_thumbnail_url": "https://imgur.com/Gth15DY.png"
+  }
+}
